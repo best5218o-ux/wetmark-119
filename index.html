@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WET-MARK 119 — 젖은 문에도 붙는 3중 가시 인명수색 표지 (시연판 v3)</title>
+<style>
+:root{--ink:#1b1f24;--sub:#5b6470;--line:#d9dde3;--bg:#f6f7f9;--card:#fff;--red:#c8102e;--amber:#e8a317;--navy:#13294b;--glow:#9cff6b;--ok:#1f7a4d}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+header{background:var(--navy);color:#fff;padding:22px 20px 18px}
+header .wrap{max-width:1120px;margin:0 auto}
+header h1{margin:0;font-size:26px;letter-spacing:-.5px}
+header h1 b{color:var(--amber)}
+header p{margin:6px 0 0;color:#c9d3e3;font-size:14px}
+.badge{display:inline-block;font-size:12px;background:var(--red);color:#fff;border-radius:4px;padding:2px 8px;margin-right:6px;vertical-align:middle}
+main{max-width:1120px;margin:0 auto;padding:18px 16px 40px}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+nav button{border:1px solid var(--line);background:#fff;padding:8px 14px;border-radius:20px;font-size:14px;cursor:pointer}
+nav button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+section{display:none}
+section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:14px}
+.card h2{margin:0 0 6px;font-size:19px}
+.card h3{margin:12px 0 6px;font-size:16px}
+.muted{color:var(--sub);font-size:13px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:820px){.grid2,.grid3,.grid4{grid-template-columns:1fr}}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .v{font-size:26px;font-weight:800;color:var(--navy)}
+.kpi .v.red{color:var(--red)}
+.kpi .l{font-size:13px;color:var(--sub)}
+label{display:block;font-size:13px;color:var(--sub);margin:8px 0 3px}
+select,input[type=text],input[type=number]{width:100%;padding:8px;border:1px solid var(--line);border-radius:6px;font-size:14px}
+input[type=range]{width:100%}
+.views{display:flex;gap:6px;margin:8px 0}
+.views button{flex:1;border:1px solid var(--line);background:#fff;padding:8px;border-radius:6px;cursor:pointer;font-size:13px}
+.views button.on{background:var(--ink);color:#fff}
+.doorbox{display:flex;justify-content:center;background:#222;border-radius:8px;padding:10px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{background:#f0f2f5}
+.note{font-size:12px;color:var(--sub);background:#f8f9fb;border-left:3px solid var(--amber);padding:8px 10px;margin-top:8px}
+.leg span{display:inline-block;margin-right:12px;font-size:12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.layer{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:4px 0;font-size:13px}
+.layer div:first-child{width:12px}
+.layer div:last-child{padding:6px 10px}
+footer{max-width:1120px;margin:0 auto;padding:0 16px 30px;font-size:12px;color:var(--sub)}
+a{color:#1d4ed8}
+.pill{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;background:#eef2f7;margin:2px 2px}
+#s4 td,#s4 th{text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1><b>WET-MARK 119</b> — 젖은·그을린 문에도 붙는 3중 가시 인명수색 표지</h1>
+<p><span class="badge">시연판 v3 · 2026-11-17</span>Nitto 점착 기술(Wet Adhesion 흡수·배수 구조 · EW-514 요철 추종) × 알루미늄 호일 테이프 × 축광·재귀반사 — 주간 육안 · 암흑/연기 · 열화상 세 시야에서 모두 읽히는 무전원 표지</p>
+</div></header>
+<main>
+<nav id="tabs">
+<button data-t="s1" class="on">① 문제 — 국가화재 원자료</button>
+<button data-t="s2">② 표지 만들기 · 3시야 미리보기</button>
+<button data-t="s3">③ 열화상 대비 계산기</button>
+<button data-t="s4">④ 구조 · Nitto 기술 연결</button>
+<button data-t="s5">⑤ 시장 규모 계산기</button>
+</nav>
+
+<!-- S1 -->
+<section id="s1" class="on">
+<div class="grid4" style="margin-bottom:14px">
+<div class="kpi"><div class="v" id="k1"></div><div class="l">2024년 건축·구조물 화재 (전체 37,614건 중)</div></div>
+<div class="kpi"><div class="v red" id="k2"></div><div class="l">건축물 화재 사망 / 전체 화재 사망</div></div>
+<div class="kpi"><div class="v red" id="k3"></div><div class="l">야간(22:00~05:59) 건축 화재: 건수 비중 → 사망 비중</div></div>
+<div class="kpi"><div class="v">80,650건</div><div class="l">2025년 건축·구조물 화재 구조출동 — 수색이 일어나는 현장의 규모(소방청 구조활동현황 원자료)</div></div>
+</div>
+<div class="card" style="border-left:4px solid #c8102e">
+<h2>표시는 의무인데, 표시 도구는 정해져 있지 않다</h2>
+<div class="grid2">
+<div><b>재난현장 표준작전절차</b><br><span class="muted">SOP 212(일반 건축물화재) 2.1.1 — 검색완료를 「사전에 약속한 방법(현장물건 이용, 리본, 락카, 문개방 등)」으로 표시.<br>SSG 4(상황별 안전관리) 2.1.1 — 문 개방 전 출입문에 「진입표시」, 검색완료 후 「검색완료」 표시.</span><br><span class="muted" style="font-size:12px">출처: 대구소방 재난현장 표준작전절차(SOP) PDF, 2025-04 작성본</span></div>
+<div><b>2026-06-27 시흥 비닐하우스 화재</b><br><span class="muted">소방대가 세 차례 인명검색 후 「인명피해 없음」으로 판단 → 그로부터 17시간 만에, 이튿날 실종 신고에 따른 재수색으로 컨테이너 안에서 시신 발견. 소방서가 절차 위반 여부 조사.</span><br><span class="muted" style="font-size:12px">출처: 세계일보·경기일보 2026-07-01</span></div>
+</div></div>
+<div class="card" style="margin-top:14px">
+<h2>시간대별 건축물 화재 건수와 사망자 (2024)</h2>
+<div class="muted">막대 = 화재 건수, 빨간 선 = 사망자. 회색 띠 = 야간(22~06시). 야간에는 화재 1건당 사망이 주간의 약 2배다(건축 1.65 대 0.82, 주거 2.97 대 1.29명/100건). 거주자가 잠들어 발견이 늦고, 어둠 속 연기 수색 부담이 커지는 시간대다.</div>
+<svg id="hourChart" viewBox="0 0 1000 300" style="width:100%;height:auto"></svg>
+<div class="leg"><span><i style="background:#13294b"></i>건축물 화재 건수</span><span><i style="background:#c8102e"></i>사망자</span><span><i style="background:#e5e7eb"></i>야간 22~06시</span></div>
+</div>
+<div class="grid2">
+<div class="card">
+<h2>장소별 건축물 화재와 인명피해</h2>
+<svg id="placeChart" viewBox="0 0 520 330" style="width:100%;height:auto"></svg>
+<div class="muted">주거시설이 화재 건수 42.8%, 사망 70.4% — 문으로 칸칸이 나뉜 공간에서 방마다 인명검색을 해야 하는 곳이다.</div>
+</div>
+<div class="card">
+<h2>시도별 건축물 화재 (2024)</h2>
+<div style="max-height:330px;overflow:auto"><table id="sidoTbl"><thead><tr><th>시도</th><th>건수</th><th>사망</th><th>부상</th></tr></thead><tbody></tbody></table></div>
+</div>
+</div>
+<div class="note">2024년 인명피해 3명 이상 건축물 화재 110건(공동주택 40·단독주택 20·공장 16·숙박 13). 출처: 소방청_연간화재통계_20241231 (공공데이터포털 15060386, 37,614행), 소방청_구조활동현황(2025)(공공데이터포털 15062386) 원자료를 내려받아 직접 집계. 「건축물 화재」 = 화재유형 「건축,구조물」. 야간 = 발생 시각 22:00~05:59.</div>
+</section>
+
+<!-- S2 -->
+<section id="s2">
+<div class="grid2">
+<div class="card">
+<h2>현장 수색 표지 만들기</h2>
+<div class="muted">문 앞에서 테이프를 「/」로 붙이고 진입, 나올 때 「\」를 덧붙여 「X」를 완성한다. 가운데 칸에 결과 기호, 끝단 필기 칸에 팀·시각을 유성 마커로 적는다.</div>
+<label>수색 단계</label>
+<select id="st"><option value="in">진입 — 검색 중 ( / )</option><option value="clr" selected>검색 완료 — 요구조자 없음 ( X )</option><option value="vic">요구조자 발견 — 구조·이송 ( X + ● )</option><option value="haz">위험 — 진입 금지 ( X + ▲ )</option></select>
+<div class="grid2">
+<div><label>팀 코드</label><input id="tm" type="text" value="문화1-2"></div>
+<div><label>진입 시각</label><input id="tt" type="text" value="02:14"></div>
+</div>
+<label>메모(최대 8자)</label><input id="mm" type="text" value="3층 302" maxlength="8">
+<div class="note">「/」= 진입표시, 「X」= 검색완료 — 국내 재난현장 표준작전절차(SSG 4 2.1.1)의 두 표시에 대응하고, 미국 FEMA US&R 표시의 사선→X 방식과 같다. 세부 기호는 실증 단계에서 소방청 표준과 맞춘다.</div>
+</div>
+<div class="card">
+<h2>3시야 미리보기</h2>
+<div class="views" id="views"><button data-v="day" class="on">주간 육안</button><button data-v="dark">암흑·짙은 연기 (축광)</button><button data-v="ir">열화상 카메라</button></div>
+<div class="doorbox"><svg id="door" viewBox="0 0 260 360" style="width:260px;height:360px"></svg></div>
+<div class="muted" id="viewNote" style="margin-top:6px"></div>
+</div>
+</div>
+<div class="note">미리보기는 개념 시뮬레이션이다. 열화상 장면의 색은 ③ 계산기의 방사 모델(겉보기 온도)로 계산해 칠한다. 실물 시제품 측정은 실증 계획의 1단계다.</div>
+</section>
+
+<!-- S3 -->
+<section id="s3">
+<div class="grid2">
+<div class="card">
+<h2>열화상에서 표지가 보이는가 — 겉보기 온도 계산</h2>
+<div class="muted">열화상 카메라는 「표면이 내는 복사 + 주변에서 반사된 복사」를 본다. 같은 온도의 문 위에서도 방사율이 다른 두 줄(흑색 0.96 / 노출 알루미늄 호일 0.04)은 다른 온도로 보인다 — 전원·발열체 없이 무늬가 드러나는 원리.</div>
+<div class="views" id="scen"><button data-s="150,40">A 화점실 문</button><button data-s="90,30" class="on">B 기본</button><button data-s="60,200">C 뜨거운 연기층</button><button data-s="30,30">D 온도 평형</button></div>
+<label>문 표면 온도 <b id="tdV"></b> ℃</label><input id="td" type="range" min="10" max="300" value="90">
+<label>주변 반사 온도(연기층·벽) <b id="trV"></b> ℃</label><input id="tr" type="range" min="0" max="300" value="30">
+<label>표면 오염 피복률(물막·그을음) <b id="cvV"></b> %</label><input id="cv" type="range" min="0" max="100" value="0">
+<label>문 도장 방사율(비교용) <b id="edV"></b></label><input id="ed" type="range" min="10" max="98" value="93">
+</div>
+<div class="card">
+<h2>결과</h2>
+<div class="grid2">
+<div class="kpi"><div class="v" id="r1"></div><div class="l">흑색 줄 겉보기 온도</div></div>
+<div class="kpi"><div class="v" id="r2"></div><div class="l">호일 줄 겉보기 온도</div></div>
+</div>
+<div class="kpi" style="margin-top:12px"><div class="v red" id="r3"></div><div class="l">표지 내부 대비(흑색 − 호일, 절댓값) — 클수록 열화상 화면에서 무늬가 뚜렷하다</div></div>
+<div class="kpi" style="margin-top:12px"><div class="v" id="r4"></div><div class="l">비교: 일반 테이프(ε 0.96) − 도장 문(ε 0.93) — 일반 테이프는 열화상에서 문과 거의 구별되지 않는다</div></div>
+<svg id="irBar" viewBox="0 0 400 70" style="width:100%;margin-top:10px"></svg>
+<div class="muted" id="irMsg"></div>
+</div>
+</div>
+<div class="note">모델: 겉보기 복사 = ε·σT<sub>표면</sub><sup>4</sup> + (1−ε)·σT<sub>반사</sub><sup>4</sup> (회색체·광대역 근사). 방사율: 알루미늄 호일 0.04, 흑색 무광 래커 0.96~0.98(Optris 방사율표), 그을음 0.97(Wikipedia Emissivity), 도료 0.92~0.94(Optris 방사율표 — 문 도장 기본값 0.93). 오염 피복률은 호일 줄 방사율을 0.97 쪽으로 선형 보간. 문 온도 = 주변 반사 온도이면 대비는 0이 된다 — 이 한계 때문에 육안·축광 줄을 함께 둔다(3중 중복).</div>
+</section>
+
+<!-- S4 -->
+<section id="s4">
+<div class="grid2">
+<div class="card">
+<h2>테이프 구조</h2>
+<div class="muted" style="margin-bottom:6px">표면은 위로 쌓지 않고 <b>옆으로 번갈아</b> 배치한다 — 호일이 덮이면 낮은 방사율이 사라지기 때문.</div>
+<div style="display:flex;height:34px;border-radius:6px;overflow:hidden;margin-bottom:8px"><div style="flex:1;background:#c0c0c0"></div><div style="flex:1;background:#ff7a00"></div><div style="flex:1;background:#c0c0c0"></div><div style="flex:1;background:#9cff6b"></div><div style="flex:1;background:#c0c0c0"></div><div style="flex:1;background:#ff7a00"></div><div style="flex:1;background:#222"></div></div>
+<div class="layer"><div style="background:#c0c0c0"></div><div><b>표면 A — 노출 알루미늄 호일 줄</b>(ε≈0.04) · 흑색 바탕(ε≈0.96)과 번갈아 열화상 무늬 · Nitto 알루미늄 호일 테이프(N13F·P-100) 계열</div></div>
+<div class="layer"><div style="background:#ff7a00"></div><div><b>표면 B — 형광 주황 + 재귀반사 줄</b> — 주간·랜턴 빛에서 육안 식별</div></div>
+<div class="layer"><div style="background:#9cff6b"></div><div><b>표면 C — 축광 줄</b> — 랜턴 빛으로 충전, 정전·연기에서 발광(지속시간은 실증 1단계 측정)</div></div>
+<div class="layer"><div style="background:#f0f0f0"></div><div><b>끝단 — 무광 필기 칸</b> — 유성 마커로 팀·시각 기재</div></div>
+<div class="layer"><div style="background:#7b5ea7"></div><div><b>기재 — 내열 불소수지 필름</b>(Nitto NITOFLON 계열) — 뜨거운 문에서 형태 유지</div></div>
+<div class="layer"><div style="background:#2b6cb0"></div><div><b>점착층 — 요철 추종 + 흡수·배수 구조</b> — 그을린·거친 면에 순응하는 EW-514 계열 점착 설계에 Wet Adhesion의 흡수·배수 구조를 빌려 씀. 수분 경화형·열박리형은 쓰지 않음(접착이 계속 강해지거나 뜨거운 문에서 떨어지는 것을 피함)</div></div>
+<div class="note">현장 조건: 방수 후 젖은 문, 그을음 막, 뜨거운 문 표면. 기존 표시 방식(락카·분필·일반 테이프)과의 비교는 실증 1·2단계에서 측정한다.</div>
+</div>
+<div class="card">
+<h2>Nitto 기술 → 새 Application</h2><div class="muted" style="margin-bottom:6px">사업화 부문 기술 선택: <b>① 점착 및 박리(Adhesion)</b></div>
+<table>
+<thead><tr><th>Nitto 기술·제품</th><th>현재 용도(원문)</th><th>WET-MARK에서의 역할</th></tr></thead>
+<tbody>
+<tr><td>Wet Adhesion 기술(Open Technology, 특허 5건)</td><td>토목·보수재, 우천 후 콘크리트, 수중 구조물, 점착 테이프</td><td>흡수·배수 구조를 빌려 방수 직후 젖은 문에 부착</td></tr>
+<tr><td>EW-514 계열 / 기름기·거친 표면용 점착 제품군</td><td>곡선·거친 표면, 기름기 덮인 표면 부착</td><td>그을린 요철 면 추종 점착</td></tr>
+<tr><td>NITOFLON(불소수지 필름)</td><td>내열·이형·절연 공정 재료</td><td>뜨거운 문에서도 형태를 지키는 기재</td></tr>
+<tr><td>알루미늄 호일 테이프(N13F, P-100, NITOFOIL)</td><td>열 반사·방습, 덕트·배관, 고온 차폐</td><td>저방사율 무늬 — 열화상 가시화</td></tr>
+<tr><td>강점착·약박리 설계</td><td>표면 보호·임시 고정 테이프</td><td>활동·화재조사 후 손으로 떼어 냄(잔사는 실증 1단계 측정)</td></tr>
+</tbody></table>
+<h3>쓰는 사람</h3>
+<span class="pill">진압·구조대원 인명검색</span><span class="pill">신속동료구조팀(RIT)</span><span class="pill">재난 붕괴현장 수색</span><span class="pill">침수 구조</span><span class="pill">화재조사 구역 표시</span><span class="pill">해외 소방·USAR</span>
+<h3>실증 계획</h3>
+<table><thead><tr><th>단계</th><th>내용</th><th>측정 지표</th></tr></thead><tbody>
+<tr><td>1. 실험실</td><td>물 분무·그을음·80℃ 강판에 부착력·열화상 대비 측정</td><td>젖은 면 박리강도, 열화상 대비(℃), 축광 지속시간</td></tr>
+<tr><td>2. 훈련장</td><td>연기 훈련 시설 수색 훈련 A/B(락카·분필 vs 표지)</td><td>중복·누락 수색 방 수, 소요 시간</td></tr>
+<tr><td>3. 시범 배치</td><td>현장 대원 휴대·실화재 사용 기록</td><td>사용 기록, 대원 설문, 표준작전절차 반영 건의</td></tr>
+</tbody></table>
+</div>
+</div>
+</section>
+
+<!-- S5 -->
+<section id="s5">
+<div class="grid2">
+<div class="card">
+<h2>시장 규모 계산기 (가정값은 바꿀 수 있음)</h2>
+<label>국내 소방공무원 수 (2026 소방청 통계연보, 2025.12.31 기준)</label><input id="m1" type="number" value="66800">
+<label>현장 휴대 대상 비율 % (가정)</label><input id="m2" type="number" value="60">
+<label>1인당 연간 소모 롤 수 (가정 — 훈련 포함)</label><input id="m3" type="number" value="2" step="0.5">
+<label>롤 단가(원, 가정)</label><input id="m4" type="number" value="15000" step="1000">
+<label>해외 확장 배수 (가정 — 국내 대비)</label><input id="m5" type="number" value="20">
+</div>
+<div class="card">
+<h2>결과</h2>
+<div class="grid2">
+<div class="kpi"><div class="v" id="o1"></div><div class="l">국내 연간 소요 롤</div></div>
+<div class="kpi"><div class="v" id="o2"></div><div class="l">국내 연간 시장(원)</div></div>
+</div>
+<div class="kpi" style="margin-top:12px"><div class="v red" id="o3"></div><div class="l">해외 확장 시 연간 시장(원)</div></div>
+<div class="note">국내 소방공무원 수만 원문 수치이고 나머지는 가정이다. 시장은 2단이다 — 소방은 성능을 증명하는 레퍼런스 시장, 본 시장은 젖은·더러운 면에 붙여야 하는 현장 표시 테이프(건설·교량 점검, 해양·선박, 침수 복구 현장, B2B). 세계 화재 통계는 CTIF 세계화재통계 보고서(Report 30·31) 참고.</div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+제안: 김영민(대전소방본부 소방장) · 제2회 Nitto Open Innovation Challenge 사업화 부문 시연판 · 데이터: 소방청_연간화재통계_20241231, 소방청_구조활동현황(2025)(공공데이터포털), 2026 소방청 통계연보 · 기술: Nitto Open Technology(form.nitto.com/kr/ko/rd/ot), Nitto 제품 소개 · 열화상·축광 화면은 개념 시연이며 실측값이 아니다. 화재 통계는 원자료 집계값이다.
+</footer>
+<script>
+const D={"total":37614,"building":24385,"deaths_all":308,"inj_all":2094,"deaths_b":247,"inj_b":1755,"cas_fires_b":1395,"place":[["주거",10437,174,972],["산업시설",4662,38,315],["생활서비스",3644,2,153],["판매,업무시설",2589,24,198],["기타서비스",1788,8,52],["의료,복지시설",358,1,14],["집합시설",326,0,15],["교육시설",289,0,21],["운수자동차시설",289,0,15],["문화재시설",3,0,0]],"hour":[[0,802,12],[1,649,15],[2,610,12],[3,583,9],[4,574,10],[5,598,17],[6,648,8],[7,711,7],[8,953,16],[9,1114,6],[10,1266,28],[11,1315,6],[12,1309,1],[13,1364,6],[14,1362,7],[15,1383,10],[16,1326,13],[17,1280,10],[18,1251,5],[19,1297,15],[20,1115,13],[21,1068,3],[22,947,8],[23,860,10]],"sido":[["경기도",5530,77,400],["서울특별시",4228,22,291],["경상남도",1952,15,122],["경상북도",1734,17,157],["부산광역시",1567,16,77],["충청남도",1363,14,64],["전라남도",1146,13,54],["전북특별자치도",1145,12,52],["강원특별자치도",1140,9,102],["인천광역시",926,9,114],["충청북도",855,10,92],["대구광역시",851,10,86],["대전광역시",514,6,44],["광주광역시",504,7,35],["울산광역시",431,3,31],["제주특별자치도",359,4,19],["세종특별자치시",140,3,15]],"night_n":5623,"night_d":93};
+const $=id=>document.getElementById(id);
+const fmt=n=>Math.round(n).toLocaleString('ko-KR');
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('section').forEach(s=>s.classList.remove('on'));$(b.dataset.t).classList.add('on');});
+// KPIs
+const pct=(a,b)=>(a/b*100).toFixed(1);
+$('k1').textContent=fmt(D.building)+'건';
+$('k2').textContent=D.deaths_b+' / '+D.deaths_all+'명 ('+pct(D.deaths_b,D.deaths_all)+'%)';
+$('k3').textContent=pct(D.night_n,D.building)+'% → '+pct(D.night_d,D.deaths_b)+'%';
+// hour chart
+(function(){const s=$('hourChart');const W=1000,H=300,L=50,R=40,T=15,B=35;const pw=(W-L-R)/24;const maxN=1500,maxD=30;let g='';
+for(let h=0;h<24;h++){if(h>=22||h<6)g+=`<rect x="${L+h*pw}" y="${T}" width="${pw}" height="${H-T-B}" fill="#e5e7eb"/>`;}
+for(let v=0;v<=maxN;v+=500){const y=H-B-(v/maxN)*(H-T-B);g+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#ddd"/><text x="${L-6}" y="${y+4}" font-size="11" text-anchor="end" fill="#666">${v}</text>`;}
+for(let v=0;v<=maxD;v+=10){const y=H-B-(v/maxD)*(H-T-B);g+=`<text x="${W-R+6}" y="${y+4}" font-size="11" fill="#c8102e">${v}</text>`;}
+let pts=[];D.hour.forEach(([h,n,d])=>{const x=L+h*pw;const bh=(n/maxN)*(H-T-B);g+=`<rect x="${x+pw*0.15}" y="${H-B-bh}" width="${pw*0.7}" height="${bh}" fill="#13294b"><title>${h}시: ${n}건, 사망 ${d}명</title></rect><text x="${x+pw/2}" y="${H-B+14}" font-size="11" text-anchor="middle" fill="#444">${h}</text>`;pts.push(`${x+pw/2},${H-B-(d/maxD)*(H-T-B)}`);});
+g+=`<polyline points="${pts.join(' ')}" fill="none" stroke="#c8102e" stroke-width="2.5"/>`;
+pts.forEach(p=>{const [x,y]=p.split(',');g+=`<circle cx="${x}" cy="${y}" r="3" fill="#c8102e"/>`});
+g+=`<text x="${L}" y="${H-4}" font-size="11" fill="#666">발생 시각(시)</text><text x="${W-R}" y="${T-3}" font-size="11" text-anchor="end" fill="#c8102e">사망(명)</text>`;
+s.innerHTML=g;})();
+// place chart
+(function(){const s=$('placeChart');const rows=D.place.filter(r=>r[1]>200);const L=110,W=520,top=10,rh=34;const maxN=11000;let g='';
+rows.forEach((r,i)=>{const y=top+i*rh;const w=(r[1]/maxN)*(W-L-60);g+=`<text x="${L-6}" y="${y+15}" font-size="12" text-anchor="end">${r[0]}</text><rect x="${L}" y="${y+4}" width="${w}" height="14" fill="#13294b"/><text x="${L+w+4}" y="${y+15}" font-size="11">${fmt(r[1])}건</text>`;
+const dw=(r[2]/180)*(W-L-60);g+=`<rect x="${L}" y="${y+19}" width="${Math.max(dw,1)}" height="8" fill="#c8102e"/><text x="${L+dw+4}" y="${y+27}" font-size="10" fill="#c8102e">사망 ${r[2]}</text>`;});
+s.innerHTML=g;})();
+// sido table
+$('sidoTbl').querySelector('tbody').innerHTML=D.sido.map(r=>`<tr><td>${r[0]}</td><td>${fmt(r[1])}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+// thermal model
+const SB=t=>Math.pow(t+273.15,4);
+const app=(e,ts,tr)=>Math.pow(e*SB(ts)+(1-e)*SB(tr),0.25)-273.15;
+function thermal(){const td=+$('td').value,tr=+$('tr').value,cv=+$('cv').value/100,ed=+$('ed').value/100;
+$('tdV').textContent=td;$('trV').textContent=tr;$('cvV').textContent=Math.round(cv*100);$('edV').textContent=ed.toFixed(2);
+const eFoil=0.04+(0.97-0.04)*cv;const tb=app(0.96,td,tr),tf=app(eFoil,td,tr),tdoor=app(ed,td,tr);
+$('r1').textContent=tb.toFixed(1)+'℃';$('r2').textContent=tf.toFixed(1)+'℃';$('r3').textContent=Math.abs(tb-tf).toFixed(1)+'℃';$('r4').textContent=Math.abs(tb-tdoor).toFixed(1)+'℃';
+const lo=Math.min(tb,tf,tdoor)-5,hi=Math.max(tb,tf,tdoor)+5;const col=t=>{const k=(t-lo)/(hi-lo);const v=Math.round(25+k*225);return `rgb(${v},${v},${v})`};/* 소방 열화상 기본 white-hot 흑백 */
+$('irBar').innerHTML=`<rect x="0" y="5" width="130" height="40" fill="${col(tdoor)}"/><text x="65" y="62" font-size="11" text-anchor="middle">문 도장면</text><rect x="135" y="5" width="130" height="40" fill="${col(tb)}"/><text x="200" y="62" font-size="11" text-anchor="middle">흑색 줄</text><rect x="270" y="5" width="130" height="40" fill="${col(tf)}"/><text x="335" y="62" font-size="11" text-anchor="middle">호일 줄</text>`;
+const c=Math.abs(tb-tf);$('irMsg').textContent=(tf>tb&&c>=1?'역대비 — 뜨거운 연기층을 반사한 호일이 더 밝게 보인다. 줄무늬 무늬는 그대로 드러난다. ':'')+(c<1?'대비가 거의 없다 — 문과 주변 온도가 같거나 호일이 오염됐다. 이때는 축광·재귀반사 줄로 읽는다.':(c<5?'약한 대비 — 가까이에서 무늬 식별 가능 수준(실측 필요).':'뚜렷한 대비 — 열화상 화면에서 줄무늬로 드러난다(실측 필요).'));
+window._ir={tb,tf,tdoor,col};drawDoor();}
+['td','tr','cv','ed'].forEach(i=>$(i).oninput=thermal);
+document.querySelectorAll('#scen button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#scen button').forEach(x=>x.classList.remove('on'));b.classList.add('on');const [a,c]=b.dataset.s.split(',');$('td').value=a;$('tr').value=c;thermal();});
+// door preview
+let view='day';
+document.querySelectorAll('#views button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#views button').forEach(x=>x.classList.remove('on'));b.classList.add('on');view=b.dataset.v;drawDoor();});
+['st','tm','tt','mm'].forEach(i=>$(i).oninput=drawDoor);
+function stripe(x1,y1,x2,y2,c1,c2,w){// tape stroke with stripes
+const dx=x2-x1,dy=y2-y1,len=Math.hypot(dx,dy),ang=Math.atan2(dy,dx)*180/Math.PI;let g=`<g transform="translate(${x1},${y1}) rotate(${ang})">`;
+if(c2){for(let s=0;s<len;s+=12){g+=`<rect x="${s}" y="${-w/2}" width="6" height="${w}" fill="${c1}"/><rect x="${s+6}" y="${-w/2}" width="6" height="${w}" fill="${c2}"/>`;}}else{g+=`<rect x="0" y="${-w/2}" width="${len}" height="${w}" fill="${c1}"/>`;}
+return g+'</g>';}
+function drawDoor(){const st=$('st').value,tm=$('tm').value,tt=$('tt').value,mm=$('mm').value;const ir=window._ir||{tb:80,tf:35,tdoor:60,col:()=>'#888'};
+let bg,frame,c1,c2,txt,glowF='';
+if(view==='day'){bg='#8a6a4a';frame='#5a4632';c1='#ff7a00';c2=null;txt='#111';}
+else if(view==='dark'){bg='#0b0d0f';frame='#14171a';c1='#9cff6b';c2=null;txt='#9cff6b';glowF='filter="url(#gl)"';}
+else{bg=ir.col(ir.tdoor);frame=ir.col(ir.tdoor);c1=ir.col(ir.tb);c2=ir.col(ir.tf);txt='#fff';}
+let g=`<defs><filter id="gl"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>`;
+g+=`<rect x="0" y="0" width="260" height="360" fill="${frame}"/><rect x="20" y="15" width="220" height="340" fill="${bg}"/><circle cx="215" cy="190" r="7" fill="${view==='ir'?ir.col(ir.tdoor):'#c9b27a'}"/>`;
+if(view==='dark')g+=`<rect x="20" y="15" width="220" height="340" fill="#000" opacity="0.35"/>`;
+const cx=130,cy=130,s=70,w=16;
+g+=`<g ${glowF}>`+stripe(cx-s,cy+s,cx+s,cy-s,c1,c2,w);
+if(st!=='in')g+=stripe(cx-s,cy-s,cx+s,cy+s,c1,c2,w);
+g+='</g>';
+const ink=txt;const op=view==='day'?1:0;
+g+=`<g fill="${ink}" opacity="${op}" font-weight="700" text-anchor="middle"><text x="${cx}" y="${cy-s+8}" font-size="15">${tm}</text><text x="${cx}" y="${cy+s+18}" font-size="15">${tt}</text><text x="${cx}" y="${cy+s+38}" font-size="13">${mm}</text></g>`;
+if(st==='vic')g+=`<circle cx="${cx}" cy="${cy}" r="14" fill="${view==='dark'?'#9cff6b':(view==='ir'?ir.col(ir.tf):'#c8102e')}" ${glowF}/>`;
+if(st==='haz')g+=`<polygon points="${cx},${cy-16} ${cx-16},${cy+12} ${cx+16},${cy+12}" fill="${view==='dark'?'#9cff6b':(view==='ir'?ir.col(ir.tf):'#c8102e')}" ${glowF}/>`;
+$('door').innerHTML=g;
+const notes={day:'주간·랜턴 빛: 형광 주황+재귀반사 줄이 문 색과 무관하게 드러난다. 팀·시각·메모는 끝단 무광 필기 칸에 유성 마커로 적는다.',dark:'정전·짙은 연기: 랜턴 빛으로 충전된 축광 줄이 스스로 빛나 「/」「X」 모양이 보인다(지속시간은 실측 필요). 필기는 보이지 않으므로 모양 기호로 읽는다.',ir:'열화상: 흑색·호일 줄무늬가 서로 다른 겉보기 온도로 보여 「X」 모양이 드러난다. 색은 ③ 계산기 값으로 칠했다(현재 대비 '+Math.abs(ir.tb-ir.tf).toFixed(1)+'℃). 필기는 열화상에 보이지 않는다.'};
+$('viewNote').textContent=notes[view];}
+// market
+function market(){const n=+$('m1').value*(+$('m2').value/100)*(+$('m3').value);const krw=n*(+$('m4').value);$('o1').textContent=fmt(n)+'롤';$('o2').textContent=fmt(krw/1e8)+'억';$('o3').textContent=fmt(krw*(+$('m5').value)/1e8)+'억';}
+['m1','m2','m3','m4','m5'].forEach(i=>$(i).oninput=market);
+thermal();market();drawDoor();
+</script>
+</body>
+</html>
